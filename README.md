@@ -11,13 +11,7 @@ This repository contains my solutions to Python programming challenges from Hack
 - Understand Python concepts through practical exercises.
 - Track my progress as I learn and solve more challenges.
 
-##  Topics Covered
 
-- Python Lists
-- List Comprehensions
-- If-Else(Conditional Statements)
-
-*More topics will be added as I progress.*
 
 ##  Solutions
 
@@ -264,6 +258,81 @@ Learned how to generate symmetrical patterns using Python loops, string manipula
 ### Solution
 
 [View Python Solution](alphabet_rangoli.py)
+
+
+
+# HackerRank - The Minion Game
+
+## 📌 Problem Description
+
+The Minion Game is a string manipulation problem from HackerRank.
+
+Two players, Kevin and Stuart, create substrings from a given string.
+
+- **Kevin:** Scores points for substrings starting with vowels (A, E, I, O, U).
+- **Stuart:** Scores points for substrings starting with consonants.
+- Each occurrence of a substring contributes one point.
+
+The player with the highest score wins.
+
+## 🔗 Problem Link
+
+[The Minion Game – HackerRank](https://www.hackerrank.com/challenges/the-minion-game/problem)
+
+## 💡 Approach
+
+Instead of generating all possible substrings, I used mathematical counting.
+
+For every character in the string:
+
+- If the character is a vowel, add `len(string) - i` to Kevin's score.
+- Otherwise, add `len(string) - i` to Stuart's score.
+
+This calculates how many substrings can start at each index.
+
+## 🛠️ Concepts Covered
+
+- Python Strings
+- String Indexing
+- For Loops
+- If-Else Conditions
+- Substring Counting
+- Time Complexity
+
+## 💻 Example
+
+**Input:**
+```text
+BANANA
+```
+
+**Output:**
+```text
+Stuart 12
+```
+
+## ⏱️ Complexity Analysis
+
+- **Time Complexity:** O(n)
+- **Space Complexity:** O(1)
+
+## 📂 Solution File
+
+[View minion_game.py](./minion_game.py)
+
+---
+
+⭐ Practising Python and improving problem-solving skills through HackerRank.
+
+
+
+
+
+
+
+
+
+
 
   
 
