@@ -325,6 +325,16 @@ Stuart 12
 ⭐ Practising Python and improving problem-solving skills through HackerRank.
 
 
+---
+
+
+
+
+## 🧱 Greedy Problems
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Piling Up! | Medium | [View Explanation](Piling_Up/README.md) |
 
 
 
@@ -332,7 +342,7 @@ Stuart 12
 
 
 
-
+---
 
   
 
