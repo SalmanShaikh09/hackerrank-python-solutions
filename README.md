@@ -48,6 +48,14 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 |---|---|---|
 | Alphabet Rangoli | Easy | [View Explanation](Alphabet_Rangoli/README.md) · [View Code](Alphabet_Rangoli/alphabet_rangoli.py) |
 
+---
+
+### 🔢 Itertools
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| itertools.product() | Easy | [View Explanation](Itertools_Product/README.md) · [View Code](Itertools_Product/itertools_product.py) |
+
 
 ## 🛠️ Language and Tools
 
