@@ -40,6 +40,14 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 |---|---|---|
 | Python If-Else | Easy | [View Explanation](Python_If_Else/README.md) · [View Code](Python_If_Else/python_if_else.py) |
 
+---
+
+### 🔤 String Manipulation and Pattern Printing
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Alphabet Rangoli | Easy | [View Explanation](Alphabet_Rangoli/README.md) · [View Code](Alphabet_Rangoli/alphabet_rangoli.py) |
+
 
 ## 🛠️ Language and Tools
 
