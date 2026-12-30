@@ -339,10 +339,13 @@ Stuart 12
 
 
 
-
-
-
 ---
+
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Classes: Dealing with Complex Numbers | Medium | [View Explanation](Complex_Numbers/README.md) |
+
 
   
 
