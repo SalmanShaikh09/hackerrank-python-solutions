@@ -74,6 +74,14 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 
 ---
 
+### 📦 Lists Methods
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Python Lists | Easy | [View Explanation](Python_Lists/README.md) · [View Code](Python_Lists/python_lists.py) |
+
+---
+
 
 ## 🛠️ Language and Tools
 
