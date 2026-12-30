@@ -64,6 +64,16 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 |---|---|---|
 | List Comprehensions | Easy | [View Explanation](List_Comprehensions/README.md) · [View Code](List_Comprehensions/list_comprehensions.py) |
 
+---
+
+### 🔤 String Manipulation
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Minion Game | Medium | [View Explanation](Minion_Game/README.md) · [View Code](Minion_Game/minion_game.py) |
+
+---
+
 
 ## 🛠️ Language and Tools
 
