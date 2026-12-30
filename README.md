@@ -56,6 +56,14 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 |---|---|---|
 | itertools.product() | Easy | [View Explanation](Itertools_Product/README.md) · [View Code](Itertools_Product/itertools_product.py) |
 
+---
+
+### 📦 Lists and Data Structures
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| List Comprehensions | Easy | [View Explanation](List_Comprehensions/README.md) · [View Code](List_Comprehensions/list_comprehensions.py) |
+
 
 ## 🛠️ Language and Tools
 
