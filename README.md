@@ -82,6 +82,14 @@ My goal is to strengthen my Python fundamentals, improve problem-solving skills,
 
 ---
 
+## 🧮 Python Built-Ins
+
+| Problem | Difficulty | Solution |
+|---|---|---|
+| Reduce Function | Medium | [View Explanation](Reduce-Function/README.md) |
+
+---
+
 
 ## 🛠️ Language and Tools
 
